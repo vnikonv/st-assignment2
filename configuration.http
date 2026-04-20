@@ -1,0 +1,71 @@
+// Three Endpoints + :id endpoints
+
+### Students
+POST http://localhost:3000/api/students
+Content-Type: application/json
+
+{
+  "name": "Kylar Robinson",
+  "email": "kylar_robinson@gmail.com"
+}
+
+###
+GET http://localhost:3000/api/students
+
+### Courses
+POST http://localhost:3000/api/courses
+Content-Type: application/json
+
+{
+  "course_name": "English",
+  "instructor": "Dr. Young",
+  "credit_hours": 5
+}
+
+### Enroll
+POST http://localhost:3000/api/enrollments
+Content-Type: application/json
+
+{
+  "student_id": 1,
+  "course_id": 1
+}
+
+### Put Grades
+PUT http://localhost:3000/api/enrollments/1
+Content-Type: application/json
+
+{
+  "assignment1": 60,
+  "assignment2": 70,
+  "midterm_exam": 40,
+  "final_exam": 100,
+  "final_project": 90
+}
+
+### Put Grade
+PUT http://localhost:3000/api/enrollments/1
+Content-Type: application/json
+
+{
+  "midterm_exam": 70
+}
+
+### Update Student's email
+PUT http://localhost:3000/api/students/1
+Content-Type: application/json
+
+{
+  "email": "kylar2@gmail.com"
+}
+
+### Update Student's name
+PUT http://localhost:3000/api/students/1
+Content-Type: application/json
+
+{
+  "name": "Kylar Jackson"
+}
+
+### Remove Student
+DELETE http://localhost:3000/api/students/1
