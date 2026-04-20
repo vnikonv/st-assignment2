@@ -1,7 +1,7 @@
 // Three Endpoints + :id endpoints
 
 ### Students
-POST http://localhost:3000/api/students
+POST http://localhost:{{port}}/api/students
 Content-Type: application/json
 
 {
@@ -10,10 +10,10 @@ Content-Type: application/json
 }
 
 ###
-GET http://localhost:3000/api/students
+GET http://localhost:{{port}}/api/students
 
 ### Courses
-POST http://localhost:3000/api/courses
+POST http://localhost:{{port}}/api/courses
 Content-Type: application/json
 
 {
@@ -23,7 +23,7 @@ Content-Type: application/json
 }
 
 ### Enroll
-POST http://localhost:3000/api/enrollments
+POST http://localhost:{{port}}/api/enrollments
 Content-Type: application/json
 
 {
@@ -32,7 +32,7 @@ Content-Type: application/json
 }
 
 ### Put Grades
-PUT http://localhost:3000/api/enrollments/1
+PUT http://localhost:{{port}}/api/enrollments/1
 Content-Type: application/json
 
 {
@@ -44,7 +44,7 @@ Content-Type: application/json
 }
 
 ### Put Grade
-PUT http://localhost:3000/api/enrollments/1
+PUT http://localhost:{{port}}/api/enrollments/1
 Content-Type: application/json
 
 {
@@ -52,7 +52,7 @@ Content-Type: application/json
 }
 
 ### Update Student's email
-PUT http://localhost:3000/api/students/1
+PUT http://localhost:{{port}}/api/students/1
 Content-Type: application/json
 
 {
@@ -60,7 +60,7 @@ Content-Type: application/json
 }
 
 ### Update Student's name
-PUT http://localhost:3000/api/students/1
+PUT http://localhost:{{port}}/api/students/1
 Content-Type: application/json
 
 {
@@ -68,4 +68,4 @@ Content-Type: application/json
 }
 
 ### Remove Student
-DELETE http://localhost:3000/api/students/1
+DELETE http://localhost:{{port}}/api/students/1
