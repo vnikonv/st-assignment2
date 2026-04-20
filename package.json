@@ -5,8 +5,10 @@
   "main": "index.js",
   "scripts": {
     "start": "node server.js",
-    "test": "jest",
-    "test:coverage": "jest --coverage"
+    "test": "cross-env NODE_ENV=test jest",
+    "test:coverage": "jest --coverage",
+    "all": "pm2 start ecosystem.config.js",
+    "kill": "pm2 kill"
   },
   "jest": {
     "coverageReporters": [

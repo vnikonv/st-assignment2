@@ -1,6 +1,6 @@
 // Three Endpoints + :id endpoints
 
-### Students
+### Create Students
 POST http://localhost:{{port}}/api/students
 Content-Type: application/json
 
@@ -9,7 +9,7 @@ Content-Type: application/json
   "email": "kylar_robinson@gmail.com"
 }
 
-###
+### Get Students
 GET http://localhost:{{port}}/api/students
 
 ### Courses
@@ -43,7 +43,7 @@ Content-Type: application/json
   "final_project": 90
 }
 
-### Put Grade
+### Put A Grade
 PUT http://localhost:{{port}}/api/enrollments/1
 Content-Type: application/json
 
